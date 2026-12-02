@@ -18,64 +18,61 @@
 .service-card.featured .icon{
   background-color:#008B8B !important;
   color:#FFFFFF !important;
-}
-.wa-icon {
-  width: 46px;
-  height: 46px;
-  flex-shrink: 0;
 
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  border-radius: 50%;
 }
 
-.wa-icon img {
-  width: 24px;
-  height: 24px;
+.article-image {
+  width: 100%;
+  height: 200px; /* Sesuaikan tinggi kotak gambarnya */
+  object-fit: cover; /* Agar foto terpotong proporsional */
   display: block;
 }
 
+.wa-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
 .wa-item {
-  display: flex !important;
-  align-items: center !important;
-  gap: 14px !important;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.wa-icon {
+  width: 40px;
+  height: 40px;
+  min-width: 40px; /* Mencegah ikon gepeng */
+  background-color: #25D366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wa-icon img {
+  width: 22px;
+  height: 22px;
 }
 
 .wa-info {
-  flex: 1 !important;
-  min-width: 0 !important;
-  display: block !important;
+  display: flex;
+  flex-direction: column; /* Nama BUM Desa di atas, nomor di bawah */
+  gap: 4px;
+  flex: 1;
 }
 
 .wa-info strong {
-  display: block !important;
-  margin-bottom: 3px !important;
+  font-size: 16px;
 }
 
-.wa-info > span {
-  display: block !important;
-  margin-bottom: 7px !important;
-}
-
-.wa-number {
-  display: flex !important;
-  align-items: center !important;
-  gap: 6px !important;
-  width: fit-content !important;
-  white-space: nowrap !important;
-}
-
-.wa-number img {
-  width: 18px !important;
-  height: 18px !important;
-  object-fit: contain !important;
-  flex-shrink: 0 !important;
-}
-
-.wa-number span {
-  display: inline-block !important;
-  margin: 0 !important;
-  font-size: 13px !important;
+.wa-info span {
+  font-size: 14px;
+  opacity: 0.9;
 }
