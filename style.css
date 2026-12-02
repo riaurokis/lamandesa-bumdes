@@ -829,3 +829,28 @@ p {
   font-size: 12px;
   text-align: center;
 }
+/* MERAPIKAN LOGO DI FOOTER */
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+}
+
+.footer-brand .brand-mark {
+  display: grid;
+  place-items: center;
+  margin: 0;
+  color: white;
+}
+
+.footer-brand span {
+  display: inline;
+  margin: 0;
+  font-size: 21px;
+  color: white;
+}
+
+.footer-brand > span:last-child > span {
+  color: var(--green);
+}
