@@ -1356,3 +1356,71 @@ body {
     border-bottom: 1px solid #b6e3eb;
   }
 }
+
+/* === KARTU ARTIKEL LINK EKSTERNAL === */
+.article-card-link {
+  display: flex;
+  text-decoration: none;
+  color: inherit;
+}
+
+.article-card-link article {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.article-card-link .article-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.article-card-link .article-body p {
+  flex: 1;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--turkish);
+}
+
+/* === MENGUNCI 3 KARTU ARTIKEL SEJAJAR === */
+.article-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 20px !important;
+  align-items: stretch !important;
+}
+
+.article-card-link {
+  display: flex;
+  width: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+.article-card-link article {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 0;
+}
+
+.article-card-link .article-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.article-card-link .article-body p {
+  flex: 1;
+}
+
+@media (max-width: 850px) {
+  .article-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
