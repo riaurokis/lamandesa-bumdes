@@ -1174,3 +1174,185 @@ p {
   max-width: 680px;
   margin: 0;
 }
+
+
+/* =========================================================
+   TEMA PERPADUAN HIJAU TOSKA & BIRU TURKISH (LAMANDESA)
+   ========================================================= */
+
+:root {
+  --green: #20b2aa;      /* Hijau Toska */
+  --green2: #008b8b;     /* Hijau Toska Gelap */
+  --turkish: #0093af;    /* Biru Turkish */
+  --turkish2: #006d82;   /* Biru Turkish Gelap */
+  --lime: #b2ebf2;       /* Aksen Biru-Hijau Cerah */
+  --cream: #f0f9fa;      /* Latar Halaman Soft Aqua */
+  --ink: #0f3842;        /* Warna Teks Utama Gelap Nyaman */
+  --muted: #52737a;      /* Warna Teks Paragraf */
+  --line: #d4eaee;       /* Garis Pemisah */
+}
+
+/* 1. TOPBAR & NAVBAR */
+.topbar {
+  background: linear-gradient(90deg, var(--turkish2) 0%, var(--green2) 100%) !important;
+  color: #e6f9fc !important;
+}
+
+.brand {
+  color: var(--turkish) !important;
+}
+
+.brand > span:last-child > span {
+  color: var(--green) !important;
+}
+
+.brand-mark {
+  background: linear-gradient(135deg, var(--turkish), var(--green)) !important;
+}
+
+.nav-cta {
+  background: linear-gradient(135deg, var(--turkish), var(--green)) !important;
+}
+
+/* 2. HERO SECTION (GRADASI LEMBUT HIJAU & BIRU TURKISH) */
+.hero {
+  background: linear-gradient(135deg, #e0f5f8 0%, #f2fbfa 52%, #dcf4f2 100%) !important;
+}
+
+.eyebrow {
+  color: var(--turkish) !important;
+}
+
+.button.primary {
+  background: linear-gradient(135deg, var(--turkish), var(--green)) !important;
+  box-shadow: 0 8px 20px rgba(0, 147, 175, 0.25);
+}
+
+.button.secondary {
+  border-color: #9ed5de !important;
+  color: var(--turkish2) !important;
+}
+
+/* 3. KARTU GRAFIK DI HERO */
+.hero-card {
+  background: linear-gradient(145deg, var(--turkish) 0%, var(--green2) 100%) !important;
+}
+
+.mini-chart {
+  background: rgba(8, 56, 68, 0.45) !important;
+}
+
+.dashboard-grid {
+  background: rgba(255, 255, 255, 0.18) !important;
+}
+
+.dashboard-grid div {
+  background: rgba(8, 56, 68, 0.55) !important;
+}
+
+/* 4. PITA STATISTIK TENGAH */
+.stats {
+  background: linear-gradient(90deg, var(--turkish2) 0%, var(--turkish) 50%, var(--green2) 100%) !important;
+}
+
+.stats span,
+.stats p {
+  color: #d8f4f8 !important;
+}
+
+/* 5. KARTU KUTIPAN & FITUR */
+.feature-list b {
+  color: var(--turkish) !important;
+}
+
+.quote-card {
+  background: linear-gradient(135deg, #dcf3f7 0%, #dff5f2 100%) !important;
+  border: 1px solid #bce4ea;
+}
+
+.quote-card span {
+  color: var(--turkish) !important;
+}
+
+/* 6. DIREKTORI BUM DESA & ARTIKEL (AKSEN GARIS ATAS SELANG-SELING) */
+.directory-grid article,
+.article-grid article {
+  border-top: 4px solid var(--turkish) !important;
+  box-shadow: 0 8px 24px rgba(0, 147, 175, 0.06);
+  transition: transform 0.2s;
+}
+
+.directory-grid article:nth-child(even),
+.article-grid article:nth-child(even) {
+  border-top-color: var(--green) !important;
+}
+
+.directory-grid article:hover,
+.article-grid article:hover {
+  transform: translateY(-4px);
+}
+
+.directory-grid span,
+.article-body > span,
+.text-link {
+  color: var(--turkish) !important;
+}
+
+/* 7. KOTAK KONSULTASI (CTA) */
+.cta {
+  background: linear-gradient(135deg, var(--turkish) 0%, var(--green) 100%) !important;
+}
+
+.cta p {
+  color: #e6f9fc !important;
+}
+
+.button.light {
+  background: #ffffff !important;
+  color: var(--turkish2) !important;
+}
+
+/* 8. FOOTER */
+.footer-main {
+  background: linear-gradient(180deg, #0b4654 0%, #0d3b38 100%) !important;
+}
+
+.footer-bottom {
+  background: #072c35 !important;
+}
+
+/* =========================================================
+   MENGUBAH AREA PUTIH MENJADI GRADASI LEMBUT TURKISH - TOSKA
+   ========================================================= */
+
+/* 1. Navbar atas tidak lagi putih polos */
+.navbar {
+  background: rgba(226, 247, 250, 0.94) !important;
+  border-bottom: 1px solid #b6e3eb !important;
+}
+
+/* 2. Latar keseluruhan halaman (Section Layanan, Direktori, Artikel, dll.) */
+body {
+  background: linear-gradient(180deg, #dff5f8 0%, #e4f7f5 50%, #d8f2f6 100%) !important;
+}
+
+/* 3. Kartu Direktori BUM Desa & Kartu Artikel tidak lagi putih polos */
+.directory-grid article,
+.article-grid article {
+  background: linear-gradient(145deg, #eefbfc 0%, #e6f8f6 100%) !important;
+  border: 1px solid #b8e4ec !important;
+  box-shadow: 0 10px 26px rgba(0, 147, 175, 0.08) !important;
+}
+
+/* 4. Tombol Secondary di Hero & Menu Mobile */
+.button.secondary {
+  background: rgba(255, 255, 255, 0.65) !important;
+  border: 1px solid #7cc8d6 !important;
+}
+
+@media (max-width: 850px) {
+  .nav-links {
+    background: #dff5f8 !important;
+    border-bottom: 1px solid #b6e3eb;
+  }
+}
