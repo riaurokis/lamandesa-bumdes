@@ -31,6 +31,53 @@ a {
   color: inherit;
 }
 
+/* === GRAFIK KATEGORI IBM DI HERO CARD === */
+.ibm-bars {
+  height: 165px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  gap: 16px;
+  padding-top: 22px;
+}
+
+.ibm-col {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.ibm-col span {
+  font-size: 13px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.ibm-col i {
+  display: block;
+  width: 34px;
+  max-width: 100%;
+  background: var(--lime);
+  border-radius: 7px 7px 2px 2px;
+  opacity: 0.95;
+  transition: transform 0.2s;
+}
+
+.ibm-col:hover i {
+  transform: scaleY(1.04);
+  background: #ffffff;
+}
+
+.ibm-col small {
+  font-size: 11px;
+  color: #d9eee5;
+  text-align: center;
+  white-space: nowrap;
+}
 /* TOPBAR & NAVBAR */
 .topbar {
   background: var(--green2);
@@ -427,6 +474,58 @@ p {
 .text-link {
   font-weight: 800;
   color: var(--green);
+}
+
+/* === WARNA SELANG-SELING 4 KOTAK LAYANAN (LENGKAP) === */
+
+/* Kotak 1 & 3: Biru Turkish */
+.service-grid .service-card:nth-child(odd) {
+  background-color: #0093af !important;
+  color: #ffffff !important;
+  border: none;
+}
+
+.service-grid .service-card:nth-child(odd) p {
+  color: #e6f9fc !important;
+}
+
+.service-grid .service-card:nth-child(odd) .icon {
+  background-color: #006d82 !important;
+  color: #ffffff !important;
+}
+
+.service-grid .service-card:nth-child(odd) .service-contact {
+  background: rgba(255, 255, 255, 0.2) !important;
+  color: #ffffff !important;
+}
+
+.service-grid .service-card:nth-child(odd) .service-contact:hover {
+  background: rgba(255, 255, 255, 0.32) !important;
+}
+
+/* Kotak 2 & 4 (TV Desa & Dosen PKN STAN): Hijau Toska */
+.service-grid .service-card:nth-child(even) {
+  background-color: #20b2aa !important;
+  color: #ffffff !important;
+  border: none;
+}
+
+.service-grid .service-card:nth-child(even) p {
+  color: #e8ffff !important;
+}
+
+.service-grid .service-card:nth-child(even) .icon {
+  background-color: #008b8b !important;
+  color: #ffffff !important;
+}
+
+.service-grid .service-card:nth-child(even) .service-contact {
+  background: rgba(255, 255, 255, 0.2) !important;
+  color: #ffffff !important;
+}
+
+.service-grid .service-card:nth-child(even) .service-contact:hover {
+  background: rgba(255, 255, 255, 0.32) !important;
 }
 
 /* DIRECTORY & ARTICLES */
