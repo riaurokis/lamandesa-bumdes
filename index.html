@@ -484,6 +484,27 @@
 </footer>
 
  <script>
+  // 1. Kode untuk tombol menu garis tiga (HP)
+  const menuToggle = document.querySelector('.menu-toggle');
+  const navLinks = document.querySelector('.nav-links');
+
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    const isOpen = navLinks.classList.contains('open');
+    menuToggle.setAttribute('aria-expanded', isOpen);
+    menuToggle.textContent = isOpen ? '✕' : '☰';
+  });
+
+  // Otomatis tutup menu setelah salah satu link diklik
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.textContent = '☰';
+    });
+  });
+
+  // 2. Kode untuk popup WhatsApp
   const openWa = document.getElementById('openWhatsapp');
   const closeWa = document.getElementById('closeWhatsapp');
   const waModal = document.getElementById('waModal');
