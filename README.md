@@ -1,4 +1,4 @@
-# DesaKarya — BUMDes Website (GitHub Pages Ready)
+# SELOKA — BUMDes Website (GitHub Pages Ready)
 
 Website statis HTML/CSS/JavaScript yang siap di-upload ke GitHub Pages.
 
